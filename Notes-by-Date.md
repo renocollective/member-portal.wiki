@@ -20,4 +20,11 @@ If you've never worked in your terminal and you don't know what these commands d
   * git push origin freshrails
   * in github: open a pull request
 * DO THIS
-  * click 
+  * git clone git@github.com:renocollective/member-portal.git
+  * git checkout -b new-branch-name
+  * edit the readme file
+  * git commit -am "Added Sue-Ting to readme"
+  * git push origin new-branch-name
+  * on github submit pull request
+
+
