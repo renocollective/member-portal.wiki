@@ -11,20 +11,20 @@ If you've never worked in your terminal and you don't know what these commands d
   * `rvm use 2.3.1`
   * `gem install rails -v 5.1.2` (will take awhile)
 * Colin generating and branching our project
-  * rails new member-portal (this creates the folder and associated files)
-  * git branch fresh-rails
-  * git checkout -b fresh-rails
-  * git add .
-  * git commit -am "Added initial generated Rails project"
-  * git remote add origin https://github.com/renocollective/member-portal.git
-  * git push origin freshrails
+  * `rails new member-portal` (this creates the folder and associated files)
+  * `git branch fresh-rails`
+  * `git checkout -b fresh-rails`
+  * `git add .`
+  * `git commit -am "Added initial generated Rails project"`
+  * `git remote add origin https://github.com/renocollective/member-portal.git`
+  * `git push origin freshrails`
   * in github: open a pull request
 * DO THIS
-  * git clone git@github.com:renocollective/member-portal.git
-  * git checkout -b new-branch-name
+  * `git clone git@github.com:renocollective/member-portal.git`
+  * `git checkout -b new-branch-name`
   * edit the readme file
-  * git commit -am "Added Sue-Ting to readme"
-  * git push origin new-branch-name
+  * `git commit -am "Added Sue-Ting to readme"`
+  * `git push origin new-branch-name`
   * on github submit pull request
 
 
