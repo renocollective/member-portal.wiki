@@ -6,10 +6,10 @@ If you've never worked in your terminal and you don't know what these commands d
  * even so, we should still be branching
 * occasional members will be able to for and submit pull requests
 * we're using Rails 5.1.2, ruby 2.3.1, and rvm
- * rvm install 2.3.1 (will take awhile)
-  * you may need xcode-select --install (you have to already have xcode on your machine)
- * rvm use 2.3.1
- * gem install rails -v 5.1.2 (will take awhile)
+  * rvm install 2.3.1 (will take awhile)
+    * you may need xcode-select --install (you have to already have xcode on your machine)
+   * rvm use 2.3.1
+   * gem install rails -v 5.1.2 (will take awhile)
 * Colin generating and branching our project
  * rails new member-portal (this creates the folder and associated files)
  * git branch fresh-rails
